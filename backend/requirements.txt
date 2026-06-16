@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+openai
+python-dotenv
+faster-whisper
+groq
+sqlalchemy
+gTTS
+python-multipart
